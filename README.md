@@ -1,8 +1,7 @@
 # Nako OS
 
 A hyper-optimized, 64-bit bare-metal operating system written from scratch in C and x86_64 Assembly.
-![Nako OS Screenshot](screenshot.png)
-
+![Nako OS Screenshot](nako%20OS.png)
 ## Features
 - **64-bit Long Mode:** Bootloader transitions from 16-bit real mode to 64-bit long mode.
 - **Custom Page Tables:** Identity maps the first 2MB of memory.
