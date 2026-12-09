@@ -27,7 +27,7 @@ os.img: boot.bin kernel.bin exfat-volume.img
 	dd if=exfat-volume.img of=os.img bs=512 seek=2048 conv=notrunc status=none
 
 run: os.img
-	qemu-system-x86_64 -fda os.img -no-reboot -no-shutdown
+	qemu-system-x86_64 -drive file=os.img,format=raw,if=ide -boot c -no-reboot -no-shutdown
 
 clean:
 	rm -f *.o *.bin
