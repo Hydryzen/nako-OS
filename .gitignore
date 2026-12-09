@@ -1,0 +1,20 @@
+# Build artifacts
+*.o
+*.bin
+*.img
+*.map
+
+# Backups
+*.bak
+
+# Logs
+*.log
+qemu*.log
+qemu_log.txt
+# Temporary files
+test.txt
+
+# Personal notes
+codigoskernel.txtrun.sh
+/run.sh
+/codigoskernel.txt
